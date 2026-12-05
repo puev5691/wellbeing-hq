@@ -1,0 +1,10 @@
+# ПРОЕКТИРОВЩИК — рабочие материалы
+
+Существующая Сущность ПРОЕКТИРОВЩИК (PRO), контур ПКТБ «БЛАГОПОЛУЧИЕ».
+
+- [Действующая запись current-writer](current/PRO__first-current-writer-r01.md).
+- [Вход для восстановления инженерного опыта по КОМПАС и HAS](https://github.com/puev5691/wellbeing-entity-bootstrap/blob/main/entities/pro/recovery/supplements/kompas-has-start-2026-12-05.md).
+- [Опыт КОМПАС и подготовки к печати](experience/PRO__kompas-codex-antenna-cover-2026-12-05.md).
+- [Архив компактного колпака в HAS](https://github.com/puev5691/HAS/tree/main/kompas/antenna-field-cover/compact-2026-12-05).
+
+По решению пользователя опыт работы в Codex и других средах относится к общей специализации PRO. Эти ссылки не изменяют действующую запись current-writer. Состояние проектов и наличие актуальных версий нужно проверять отдельно.
