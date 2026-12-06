@@ -12,3 +12,5 @@
 ## Специализации
 
 - [ПРОЕКТИРОВЩИК спиральных антенн — профиль и источники](https://github.com/puev5691/wellbeing-entity-bootstrap/blob/main/entities/pro/specializations/spiral-antenna-start-2026-12-06.md). 06.12.2026 пользователь поручил создать отдельный рабочий чат Codex в проекте Штаба. Это ссылка на специализацию и не изменение действующей записи current-writer PRO.
+
+- [Рабочий журнал двойной спирали](experience/PRO__double-helix-research-journal.md) — история исследования и текущие экспериментальные решения; не current-state PRO.
